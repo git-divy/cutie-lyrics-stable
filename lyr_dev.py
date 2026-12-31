@@ -8,7 +8,7 @@ from contextlib import ExitStack
 config.disable_caching = True
 
 CUTIE_CONFIG = cutie_config = json.loads(os.environ["CUTIE_CONFIG"])
-
+#imp
 class Lyrics(Scene):
 
     def construct(self):
